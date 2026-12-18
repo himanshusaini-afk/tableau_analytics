@@ -1,0 +1,36 @@
+# Secrets — never commit. Both contain the Tableau Personal Access Token.
+.env
+.kiro/settings/mcp.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Extracted artifacts
+docs/requirements_extracted.txt
+
+# Real portfolio data pulled from Tableau — do not commit
+out/
+cohort_bounce_T_POS/data/
+cohort_bounce_T_POS/output/
+cohort_bounce_T_POS/logs/
+__pycache__/
+# Saved /allData bodies and the filter viability probe. dashboard/ has its own
+# .gitignore covering these, but it is listed here too: that file only applies
+# while dashboard/ is part of a repo, and these are customer figures.
+dashboard/cache/
+*.multipart
+# Book size, partner exposure and segment bounce rates, lifted out of the
+# source docstrings so the code can live in a public repo.
+NOTES-portfolio-figures.md
+
+# Editors and OS
+.DS_Store
+*.swp
+.idea/
+
+# local MCP install + proposed config (contains a PAT placeholder)
+cohort_bounce_T_POS/mcp/node_modules/
+cohort_bounce_T_POS/mcp/package-lock.json
+cohort_bounce_T_POS/mcp/mcp.json.proposed
