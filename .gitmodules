@@ -1,0 +1,3 @@
+[submodule "dashboard"]
+	path = dashboard
+	url = https://github.com/himanshusaini-afk/tableau_analytics_dashboard.git
